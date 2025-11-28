@@ -1,5 +1,5 @@
 {
-  "name": "grumpydev-mcp",
+  "name": "@iflow-mcp/grumpydev-mcp",
   "version": "1.0.1",
   "description": "Let the grumpy senior dev review your code with this MCP server",
   "type": "module",
